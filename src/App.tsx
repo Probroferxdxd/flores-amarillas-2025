@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import WelcomePage from './components/WelcomePage';
 import UnlockPage from './components/UnlockPage';
 import SpringGarden from './components/SpringGarden';

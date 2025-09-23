@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Code, Terminal, Zap, Eye, EyeOff } from 'lucide-react';
+import { Code, Terminal, Zap} from 'lucide-react';
 
 interface WelcomePageProps {
     onSecretAccess: () => void;
@@ -44,7 +44,7 @@ const WelcomePage: React.FC<WelcomePageProps> = ({ onSecretAccess }) => {
                 <div className="text-center">
                     {/* Clickable Logo */}
                     <div
-                        className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-blue-400 to-purple-600 rounded-full mb-8 shadow-lg cursor-pointer hover:scale-110 transition-transform duration-200"
+                        className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-blue-400 to-purple-600 rounded-full mb-8 shadow-lg cursor-pointer hover:scale-110 transition-transform duration-200 active:scale-75"
                         onClick={handleLogoClick}
                     >
                         <Code className="w-10 h-10 text-white" />
@@ -62,7 +62,7 @@ const WelcomePage: React.FC<WelcomePageProps> = ({ onSecretAccess }) => {
                     <div className="grid md:grid-cols-3 gap-6 mb-12">
                         <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105">
                             <Terminal className="w-12 h-12 text-blue-400 mx-auto mb-4" />
-                            <h3 className="text-xl font-semibold text-white mb-3">Terminal Access</h3>
+                            <h3 className="text-xl font-semibold text-white mb-3">Acceso a terminales</h3>
                             <p className="text-white/70">
                                 Terminal completa con todas tus herramientas y comandos favoritos a tu alcance.
 
@@ -71,7 +71,7 @@ const WelcomePage: React.FC<WelcomePageProps> = ({ onSecretAccess }) => {
 
                         <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105">
                             <Zap className="w-12 h-12 text-purple-400 mx-auto mb-4" />
-                            <h3 className="text-xl font-semibold text-white mb-3">Lightning Fast</h3>
+                            <h3 className="text-xl font-semibold text-white mb-3">Rayo rápido</h3>
                             <p className="text-white/70">
 
                                 Rendimiento optimizado con recarga en caliente instantánea y tiempos de construcción ultrarrápidos.
@@ -80,7 +80,7 @@ const WelcomePage: React.FC<WelcomePageProps> = ({ onSecretAccess }) => {
 
                         <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all duration-300 hover:scale-105">
                             <Code className="w-12 h-12 text-green-400 mx-auto mb-4" />
-                            <h3 className="text-xl font-semibold text-white mb-3">Smart Coding</h3>
+                            <h3 className="text-xl font-semibold text-white mb-3">Codificación inteligente</h3>
                             <p className="text-white/70">
 
                                 Herramientas de finalización de código inteligente, detección de errores y refactorización automatizada.

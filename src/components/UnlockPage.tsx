@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState} from 'react';
 import { Lock, Key, Sparkles } from 'lucide-react';
 
 interface UnlockPageProps {

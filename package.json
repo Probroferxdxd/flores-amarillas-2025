@@ -1,6 +1,6 @@
 {
   "name": "flores-amarillas-app",
-
+  "homepage": "https://probroferxdxd.github.io/flores-amarillas-2025",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,8 +10,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dest"
-
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.13",
